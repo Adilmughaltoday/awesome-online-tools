@@ -269,6 +269,7 @@ A community directory of free online tools submitted by their makers — calcula
 
 ### Calculator Tools
 
+- [MathKit](https://math-kit.org) — 74 free math calculators with step-by-step working, guides and practice tables. No sign-up; inputs stay in your browser. _Free_
 - [ToolsByMeh](https://toolsbymeh.com/) — Ten free browser calculators for budget planning, mortgage, BMI, age, percentage, unit conversion, averages, income tax, logarithms and photo math. No sign-ups. _Free_
 - [Dutch Bros Calorie Calculator](https://dutchbroscaloriecalculators.com/) — Free calculator for Dutch Bros drinks: calories, sugar, caffeine, protein, carbs and fat for 305 drinks in every size. _Free_
 - [LoadCairn Calculators](https://www.loadcairn.com/calculators) — 100 free data center calculators for PUE, UPS sizing, cooling and fiber loss, each showing the formula used, with no signup required. _Freemium_

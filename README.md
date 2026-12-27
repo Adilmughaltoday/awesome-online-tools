@@ -721,6 +721,7 @@ A community directory of free online tools submitted by their makers — calcula
 - [Free Website Analyzer](https://craftedworkspaceai.com/website-analyzer) — Rules-based scan of up to three public pages showing unanswered customer questions and contact gaps, without signup or scores. _Free_
 - [Local SEO ROI Calculator](https://ailocalseoexpert.com/free-seo-tools/local-seo-roi-calculator/) — Estimates a local SEO payback month and twelve-month result from your own cost, lead, close rate and customer value figures. _Free_
 - [Krawlup](https://krawlup.com/site-report) — Run a free website report covering page speed, AI crawler access, trust and security checks, with two scans monthly, no signup. _Freemium_
+- [AgencyX Website SEO Checker](https://agencyx.dev/tools/website-seo-checker) — Scores one web page out of 100 across 31 on-page and technical SEO checks, with plain-English fixes and a report link to share. _Free_
 
 ### Social Media Tools
 

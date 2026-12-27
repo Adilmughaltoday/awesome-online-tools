@@ -1187,6 +1187,14 @@
     "url": "https://ctrlh.pages.dev/"
   },
   {
+    "name": "MathKit",
+    "url": "https://math-kit.org",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "74 free math calculators with step-by-step working, guides and practice tables. No sign-up; inputs stay in your browser.",
+    "featured": false
+  },
+  {
     "name": "ToolsByMeh",
     "url": "https://toolsbymeh.com/",
     "category": "Calculator Tools",

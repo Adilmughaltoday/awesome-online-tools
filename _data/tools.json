@@ -6512,5 +6512,13 @@
     "pricing": "Free",
     "description": "Free dog care resource with breed profiles, training and feeding guides, and a dog food calculator for portioning meals by weight.",
     "featured": false
+  },
+  {
+    "name": "Adii Digital Calculator",
+    "url": "https://adiidigital.site",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "description": "Free concrete calculators for quantity, cement bags, cost and ready-mix estimates, with the formula shown for each result.",
+    "featured": false
   }
 ]
